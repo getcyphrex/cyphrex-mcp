@@ -1,0 +1,23 @@
+{
+  "name": "@cyphrex/mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Remote MCP server that proxies to Cyphrex API",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "ai-agents",
+    "agent-security",
+    "model-context-protocol"
+  ],
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "express": "^4.18.2",
+    "zod": "^3.23.8"
+  }
+}
